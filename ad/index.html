@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wired Earbuds — Ad Creative</title>
+<style>
+  :root{ --cyan:#00e5ff; --bg:#0b0e11; --card:#151a1f; --line:#232a31; --dim:#8b959e; }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  body{ background:var(--bg); color:#eef2f5; font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:28px 20px 60px }
+  header{ max-width:1200px; margin:0 auto 26px }
+  h1{ font-size:26px; letter-spacing:-.4px; margin-bottom:6px }
+  .sub{ color:var(--dim); font-size:14px }
+  .lead{ max-width:1200px; margin:0 auto 30px; background:linear-gradient(135deg,#10262c,#131a20); border:1px solid #1d3a42; border-radius:14px; padding:20px; display:flex; gap:22px; align-items:center; flex-wrap:wrap }
+  .lead .tag{ display:inline-block; background:var(--cyan); color:#05252b; font-weight:800; font-size:11px; letter-spacing:.9px; padding:5px 11px; border-radius:20px; margin-bottom:9px }
+  .lead h2{ font-size:19px; margin-bottom:4px }
+  .lead p{ color:var(--dim); font-size:13.5px }
+  .leadvid{ width:270px; flex-shrink:0 }
+  .grid{ max-width:1200px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column }
+  .card .vwrap{ background:#000; display:flex; align-items:center; justify-content:center; min-height:170px }
+  video{ width:100%; display:block; background:#000; cursor:pointer }
+  .meta{ padding:12px 14px 14px }
+  .meta .name{ font-weight:700; font-size:13.5px; margin-bottom:5px; word-break:break-all }
+  .meta .spec{ color:var(--dim); font-size:11.5px; letter-spacing:.3px }
+  .badge{ display:inline-block; font-size:10px; font-weight:800; letter-spacing:.7px; padding:3px 8px; border-radius:12px; margin:8px 6px 0 0 }
+  .b-cyan{ background:rgba(0,229,255,.15); color:var(--cyan); border:1px solid rgba(0,229,255,.35) }
+  .b-grey{ background:rgba(255,255,255,.07); color:#aab4bd; border:1px solid rgba(255,255,255,.13) }
+  .dl{ display:inline-block; margin-top:11px; font-size:12px; font-weight:700; color:var(--cyan); text-decoration:none; border:1px solid rgba(0,229,255,.4); padding:6px 12px; border-radius:8px }
+  .dl:hover{ background:rgba(0,229,255,.12) }
+  h3.sec{ max-width:1200px; margin:34px auto 14px; font-size:13px; letter-spacing:1.3px; color:var(--dim); text-transform:uppercase }
+  footer{ max-width:1200px; margin:44px auto 0; color:var(--dim); font-size:12.5px; border-top:1px solid var(--line); padding-top:18px; line-height:1.7 }
+</style>
+</head>
+<body>
+<header>
+  <h1>Wired Earbuds — Ad Creative</h1>
+  <div class="sub">Scenario 3 · sound-quality / budget audiophile · 8 versions · click any video to play</div>
+</header>
+
+<div class="lead">
+  <div class="leadvid">
+    <video src="out/earbuds_short_9x16.mp4" controls playsinline preload="metadata" poster="thumbnail.jpg" style="border-radius:10px"></video>
+  </div>
+  <div style="flex:1; min-width:260px">
+    <span class="tag">START HERE</span>
+    <h2>17.9s vertical cut</h2>
+    <p>The lead creative for TikTok, Reels and Shorts. Full narrative arc — hook, problem, proof, contrast, CTA — at 64% of the original runtime. Bass drop lands at 10.2s.</p>
+    <a class="dl" href="out/earbuds_short_9x16.mp4" download>Download ↓</a>
+  </div>
+</div>
+
+<h3 class="sec">Vertical · 9:16 · 1080×1920</h3>
+<div class="grid" id="g1"></div>
+
+<h3 class="sec">Feed · 4:5 · 1080×1350</h3>
+<div class="grid" id="g2"></div>
+
+<h3 class="sec">Square · 1:1 · 1080×1080</h3>
+<div class="grid" id="g3"></div>
+
+<footer>
+  <strong>Audio:</strong> synthesized VO, 90&nbsp;BPM bed in A&nbsp;minor, sidechain-ducked ~10&nbsp;dB under every line. Mix ≈ −14&nbsp;dBFS, peaks −10.5 on the drop.<br>
+  <strong>Note:</strong> product imagery is AI-generated from your reference screenshot — swap real photography into <code>ad/img/</code> and re-render before paid media.<br>
+  <strong>Claims:</strong> “zero lag” as an absolute may catch ad review; “no Bluetooth lag” is safer.
+</footer>
+
+<script>
+const files = [
+  ["g1","earbuds_short_9x16.mp4","17.9s","1080×1920",["TikTok / Reels","Lead cut"],true],
+  ["g1","earbuds_full_9x16.mp4","27.8s","1080×1920",["Full script"],false],
+  ["g1","earbuds_short_9x16_clean.mp4","17.9s","1080×1920",["No text","Your captions"],true],
+  ["g1","earbuds_full_9x16_clean.mp4","27.8s","1080×1920",["No text"],false],
+  ["g2","earbuds_short_4x5.mp4","17.9s","1080×1350",["IG / FB feed"],true],
+  ["g2","earbuds_full_4x5.mp4","27.8s","1080×1350",["Full script"],false],
+  ["g3","earbuds_short_1x1.mp4","17.9s","1080×1080",["Square feed"],true],
+  ["g3","earbuds_full_1x1.mp4","27.8s","1080×1080",["Full script"],false],
+];
+for (const [g,name,dur,res,badges,hot] of files) {
+  const el = document.createElement("div");
+  el.className = "card";
+  el.innerHTML = `
+    <div class="vwrap"><video src="out/${name}" controls playsinline preload="metadata"></video></div>
+    <div class="meta">
+      <div class="name">${name}</div>
+      <div class="spec">${res} · ${dur} · H.264 + AAC</div>
+      ${badges.map(b=>`<span class="badge ${hot?'b-cyan':'b-grey'}">${b}</span>`).join("")}
+      <br><a class="dl" href="out/${name}" download>Download ↓</a>
+    </div>`;
+  document.getElementById(g).appendChild(el);
+}
+// only one video plays at a time
+document.addEventListener("play", e => {
+  document.querySelectorAll("video").forEach(v => { if (v !== e.target) v.pause(); });
+}, true);
+</script>
+</body>
+</html>
