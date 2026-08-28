@@ -1,0 +1,6 @@
+# Regenerable artifacts — rebuild with:
+#   python3 make_audio.py && python3 render.py <full|short> <9x16|4x5|1x1> [text|clean]
+preview/
+__pycache__/
+master_audio_*.wav
+*.zip
